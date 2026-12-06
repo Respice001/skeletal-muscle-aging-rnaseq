@@ -1,0 +1,4 @@
+cohort	edgeR	voom	both	edgeR_only	voom_only	union	jaccard	same_direction_in_both
+GESTALT_group	6	4	4	2	0	6	0.6666666666666666	4
+Mayo	4945	4916	4714	231	202	5147	0.9158733242665631	4714
+Wageningen	3640	3614	3457	183	157	3797	0.9104556228601528	3457

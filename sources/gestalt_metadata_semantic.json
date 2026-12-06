@@ -1,0 +1,12 @@
+{
+  "fields": [
+    "sample_id",
+    "age",
+    "gender"
+  ],
+  "rows": 53,
+  "canonical_sha256": "8858e8f5925d723cb5890399867c34628e99588a9056e5bacd914c8838bcc6d5",
+  "reference": "archived original results/tables/primary_samples.tsv; sorted rows encoded as compact ASCII JSON",
+  "previous_csv_bytes": 1118,
+  "previous_csv_sha256": "dc38214110cc18f124fdefcd4f98b8f2e98723fe45f2f805133439cf347dff43"
+}

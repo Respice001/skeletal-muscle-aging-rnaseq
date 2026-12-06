@@ -1,0 +1,61 @@
+{
+  "seed": 129643,
+  "gene_selection": {
+    "biotype": "protein_coding",
+    "CPM": 1,
+    "minimum_samples": 27,
+    "maximum_genes": 8000,
+    "ranking": "MAD descending; gene_id ascending on ties"
+  },
+  "networkType": "signed",
+  "corType": "bicor",
+  "maxPOutliers": 0.05,
+  "TOMType": "signed",
+  "maxBlockSize": 9000,
+  "deepSplit": 2,
+  "minModuleSize": 30,
+  "mergeCutHeight": 0.25,
+  "powers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30
+  ],
+  "scale_free_R2_target": 0.8,
+  "minimum_mean_connectivity": 5,
+  "module_age_formula": "ME ~ sex + age10",
+  "module_FDR": 0.05,
+  "external_projection": {
+    "minimum_genes": 20,
+    "minimum_fraction": 0.5,
+    "normalization": "within-cohort gene z score; discovery PC1 loadings fixed"
+  },
+  "preservation": {
+    "nPermutations": 200,
+    "maxModuleSize": 1000
+  },
+  "differential_coexpression": {
+    "young_age_lt": 40,
+    "old_age_ge": 65,
+    "max_hub_genes": 30,
+    "permutations": 1000,
+    "primary_label_permutation": "within sex",
+    "statistic": "old minus young mean Fisher-z Pearson correlations after within-group sex adjustment"
+  }
+}
