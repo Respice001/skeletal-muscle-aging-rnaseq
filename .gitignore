@@ -1,0 +1,9 @@
+/data/
+/results/
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
